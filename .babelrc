@@ -1,17 +1,11 @@
- {
+{
   "presets": [
-    "env"
-  ],
-  "plugins": [
-    "transform-object-rest-spread",
-    "transform-class-properties",
     [
-      "transform-builtin-extend",
+      "@babel/preset-env",
       {
-        "globals": [
-          "Error",
-          "Array"
-        ]
+        "targets": {
+          "node": "20"
+        }
       }
     ]
   ]
